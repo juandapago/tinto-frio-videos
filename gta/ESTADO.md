@@ -78,3 +78,4 @@ GTA VI salió el jueves 19 de noviembre de 2026 (PS5 y Xbox Series X|S; PC sin f
 - 2026-12-09 (mañana): corrida DETENIDA sin producir video. Metricool sigue con "You have reached your Metricool account limit" (0 posts nuevos 24 nov–10 dic; nada publicado desde el 25 nov 11:30).
 - 2026-12-09 (tarde): corrida DETENIDA sin producir video. Metricool sigue con "You have reached your Metricool account limit" (0 posts nuevos 24 nov–10 dic; nada publicado desde el 25 nov 11:30).
 - 2026-12-10 (mañana): corrida DETENIDA sin producir video. Metricool sigue con "You have reached your Metricool account limit" (0 posts nuevos 24 nov–11 dic; nada publicado desde el 25 nov 11:30).
+- 2026-12-10 (tarde): corrida DETENIDA sin producir video. Metricool sigue con "You have reached your Metricool account limit" (0 posts nuevos 24 nov–11 dic; nada publicado desde el 25 nov 11:30).
