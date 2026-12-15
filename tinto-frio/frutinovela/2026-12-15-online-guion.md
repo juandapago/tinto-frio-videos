@@ -1,6 +1,6 @@
 # Frutinovela (borrador): "Plantado en el altar"
 
-Estado: guion listo, sin generar ni publicar. Falta el sí de Juanda para generar en Canva y para cada post.
+Estado: generado en Canva el 15 dic con el sí de Juanda (https://www.canva.com/V/VAHd00zDQ4s). Sin revisar ni publicar: faltan subtítulos, audio, ronda 2, portada y su sí a cada post.
 Número de capítulo: por definir (la biblia de la serie no está en este repo).
 
 ## 1. Noticia y datos
