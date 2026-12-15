@@ -3,6 +3,11 @@
 Serie de shorts originales sobre GTA VI en la cuenta Tinto Frío (Instagram tint.ofrio, TikTok tintofrioo, YouTube).
 GTA VI salió el jueves 19 de noviembre de 2026 (PS5 y Xbox Series X|S; PC sin fecha).
 
+## LEER PRIMERO: cambio de formato (14 dic 2026)
+- Juanda ya no quiere Metricool para publicar ni el estilo de texto con voz Kokoro. Los videos de GTA VI son capítulos de frutinovela (skill frutinovela-tinto-frio, 14 dic), y nada se genera en Canva ni se publica sin su sí.
+- La tarea programada (texto del 21 nov) y gta/PROCEDIMIENTO.md siguen con el método viejo. Hasta que Juanda los cambie o diga lo contrario: no programar en Metricool; dejar investigación y guion listos, y avisarle.
+- El video del 15 dic (mañana) salió con el método viejo porque esa corrida no tuvo en cuenta el cambio.
+
 ## Videos
 
 | Fecha | Tema | Gancho | Duración | Hora | Post Metricool |
@@ -92,3 +97,4 @@ GTA VI salió el jueves 19 de noviembre de 2026 (PS5 y Xbox Series X|S; PC sin f
   - Ronda 1: [Seguro] US$2 M de mercancía no coincide entre medios → US$1,5 M dentro del coliseo; texto del mensaje y "dijeron que sí" solo en una fuente → quitados. Veredicto ALTO (0 [Seguro], 0 [Opinable]). Ronda 2: [Seguro] subtítulos de 4–5 líneas → paginados a máx. 3 (PAGE_BREAKS en make_video.py); [Seguro] escena del 86 % casi quieta → chip nuevo; cancha y chip fuera de x=930 → reducidos. 33,6 s vs 33,52 s; -14,6 LUFS, pico -1,6 dB; f0 con GTA VI + CASI US$5 M + balón. Veredicto ALTO (1 [Opinable]: al abrir algunas escenas se ve el fondo vacío una fracción de segundo). Nuevo: subtítulo palabra por palabra resaltado (comparar retención).
   - Portada D1 (GTA VI + CASI US$5 M verde + sello EN 1 NOCHE + chip PARA UN EQUIPO DE LA NBA) 15/16; D2 (1 MENSAJE) 12/16 (sin "casi", dos focos).
   - Rendimiento IG (vistas / alcance / tiempo medio / pasan de 3 s): 99 vs 4,9 → 1.774 / 1.390 / 15,6 s / 68 %; parche → 1.468 / 1.193 / 13,2 s / 63 %; disco → 1.369 / 1.114 / 8,5 s / 52 %; colegio → 1.338 / 1.059 / 14,5 s / 54 %; cifra oficial → 1.336 / 1.085 / 11,3 s / 58 % (13 compartidos, el que más); Twitch → 393 / 326 / 8,1 s / 44 %; ventas día 1 → 262 / 198; 3 cosas → 258 / 197. TikTok: entre 31 y 198 vistas, sin diferencias claras. Conclusión: ganan el conflicto ("A vs B") y las historias con giro; los récords de cifras sueltas retienen menos.
+- 2026-12-15 (tarde): sin video ni publicación, por el cambio de formato. Guion de frutinovela listo en tinto-frio/frutinovela/2026-12-15-online-guion.md (reporte de Kotaku sobre el modo online; Ronda 1 ALTO). Confirmado: 469321032 (IG+TT) y 469321047 (YT) quedaron PUBLISHED.
